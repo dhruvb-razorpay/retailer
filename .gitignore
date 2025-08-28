@@ -1,0 +1,23 @@
+# Binaries
+/bin/
+/build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go build
+*.test
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Vendor (if used)
+/vendor/
+
+# Local env
+.env
+/tmp/
